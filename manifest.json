@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "体調フェイス日記",
+  "version": "1.0",
+  "description": "スライダーで顔の表情を調整し、その日の体調を記録する拡張機能です。",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "images/icon16.png",
+      "48": "images/icon48.png",
+      "128": "images/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "images/icon16.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  },
+  "permissions": [
+    "clipboardWrite"
+  ]
+}
